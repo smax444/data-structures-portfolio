@@ -15,7 +15,7 @@ Samuel Maxwell
 
 This project uses college football coaching statistics to analyze how a coach's success in their first two seasons at a Group of Five program impacts their chances of earning a Power conference head coaching position.
 
-[View Final Project](Cleaned_Coaching_Analysis.ipynb)
+[View Final Project](Cleaned_Coaching_Analysis.html)
 
 ![Final Group Project Presentation](UseThisOne1.png)
 
