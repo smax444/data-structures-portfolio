@@ -14,6 +14,6 @@ Samuel Maxwell
 
 ### Does Winning Early at a Group of Five Schools Predict a Power Conference Head Coaching Job?
 
-This project uses NFL team statistics and machine learning to predict how many points a team will score.
+This project uses college football coaching statistics to analyze how a coach's success in their first two seasons at a Group of Five program impacts their chances of earning a Power conference head coaching position.
 
-[View Project 2](https://github.com/smax444/data-structures-portfolio/blob/main/pro2FINALFINALFINALFINALIHOOPE.ipynb)
+[View Final Project](cleaned_coaching_analysis.ipynb)
