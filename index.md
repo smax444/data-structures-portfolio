@@ -17,6 +17,6 @@ This project uses college football coaching statistics to analyze how a coach's 
 
 [View Final Project](Cleaned_Coaching_Analysis.ipynb)
 
-![Final Group Project Presentation](datagroupphot.PNG)
+![Final Group Project Presentation](UseThisOne1.png)
 
 *Final research project presentation at UNC Charlotte.*
