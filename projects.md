@@ -20,3 +20,4 @@ This project uses NFL team statistics and machine learning to predict how many p
 
 This project uses college football coaching statistics to analyze how a coach's success in their first two seasons at a Group of Five program impacts their chances of earning a Power conference head coaching position.
 
+[View Group Project](Cleaned_Coaching_Analysis.ipynb)
