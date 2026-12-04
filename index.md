@@ -8,8 +8,7 @@ Samuel Maxwell
 - [Projects](projects.md)
 - [Resume](Samuel_Maxwell_Resume1.pdf)
 - [LinkedIn](https://www.linkedin.com/in/samsosmart/)
-  ## Featured Project
-
+  
 ## Final Group Project
 
 ### Does Winning Early at a Group of Five Schools Predict a Power Conference Head Coaching Job?
