@@ -10,9 +10,9 @@ Samuel Maxwell
 - [LinkedIn](https://www.linkedin.com/in/samsosmart/)
   ## Featured Project
 
-## Project 2
+## Final Group Project
 
-### NFL Points Prediction Project
+### Does Winning Early at a Group of Five Schools Predict a Power Conference Head Coaching Job?
 
 This project uses NFL team statistics and machine learning to predict how many points a team will score.
 
